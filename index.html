@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browny Coach</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ 
+  <header>
+    <div class="header-left">
+      <img src="LOGO.png" alt="Logo" class="logo">
+      <h2>BROWNY COACH</h2>
+    </div>
+    <nav>
+      <a href="#accueil">Accueil</a>
+      <a href="#offre">Offre</a>
+      <a href="#raquettes">Raquettes</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  
+  <section id="accueil">
+    <img src="hero.jpg" alt="" class="hero">
+  </section>
+
+  <section id="offre" class="offre">
+    <h1>Coaching personnalisé pendant 1 mois</h1>
+    <p>Une seule offre, tout compris. Elle se termine à la fin du mois.</p>
+    <ul>
+    <li>Programme d'entraînement adapté à ton niveau</li>
+    <li>3 séances d'entraînement par semaine au terrain</li>
+    <li>Suivi hebdomadaire de ta progression</li>
+    <li>Ambiance motivante et esprit d'équipe</li>
+  </ul>
+    <p class="prix"><s>600 DH</s> 399 DH</p>
+    <a href="#contact" class="bouton">Je profite de l'offre</a>
+  </section>
+
+
+  <section id="raquettes" class="raquettes">
+    <h2>Nos raquettes</h2>
+    <div class="cards">
+
+      <div class="card">
+        <img src="raquette.jpg" alt="Raquette Pro 100">
+        <h3>Raquette Pro 100</h3>
+         <p class="Pr">450 DH</p>
+        <a href="#contact" class="bouton">Acheter</a>
+      </div>
+
+      <div class="card">
+        <img src="K2.jpg" alt="Raquette Power 200">
+        <h3>Raquette Power 200</h3>
+         <p class="Pr">450 DH</p>
+        <a href="#contact" class="bouton">Acheter</a>
+      </div>
+
+      <div class="card">
+        <img src="K2.jpg" alt="Raquette Control 300">
+        <h3>Raquette Control 300</h3>
+        <p class="Pr">450 DH</p>
+        <a href="#contact" class="bouton">Acheter</a>
+      </div>
+
+      <div class="card">
+        <img src="K3.webp" alt="Raquette Junior 400">
+        <h3>Raquette Junior 400</h3>
+        <p class="Pr">450 DH</p>
+        <a href="#contact" class="bouton">Acheter</a>
+      </div>
+
+    </div>
+  </section>
+
+ 
+  <section id="contact" class="contact">
+    <h2>Contactez-moi</h2>
+
+    <form action="https://api.web3forms.com/submit" method="POST">
+   
+      <input type="hidden" name="access_key" value="COLLE_TA_CLE_ICI">
+      <input type="hidden" name="subject" value="Nouvelle demande - Browny Coach">
+
+      <label>Nom</label>
+      <input type="text" name="nom" required>
+
+      <label>Prénom</label>
+      <input type="text" name="prenom" required>
+
+      <label>Email</label>
+      <input type="email" name="email" required>
+
+      <label>Téléphone</label>
+      <input type="tel" name="telephone" required>
+
+      <label>Ville</label>
+      <input type="text" name="ville" required>
+
+      <label>Âge</label>
+      <input type="number" name="age" required>
+
+      <button type="submit" class="bouton">Envoyer</button>
+    </form>
+  </section>
+
+
+  <footer>
+    <p>© 2026 Browny Coach. Tous droits réservés.</p>
+  </footer>
+
+</body>
+</html>
